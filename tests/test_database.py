@@ -264,3 +264,7 @@ def test_multiline_regex_protection(fake_workspace):
 def test_multiline_regex_block_merge_protection(fake_workspace, pattern):
     for (name, block) in sprat.raw_crude_search(pattern):
         assert b"\n\n" not in block
+
+
+def test_mangled_url(fake_workspace):
+    assert sprat.lookup("resilience-dynamics").urls == {}

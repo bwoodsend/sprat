@@ -1,0 +1,88 @@
+{
+  "info": {
+    "author": "Samir Baladi",
+    "author_email": "gitdeeper@gmail.com",
+    "bugtrack_url": null,
+    "classifiers": [
+      "Development Status :: 4 - Beta",
+      "Intended Audience :: Science/Research",
+      "License :: OSI Approved :: MIT License",
+      "Programming Language :: Python :: 3",
+      "Programming Language :: Python :: 3.10",
+      "Programming Language :: Python :: 3.11",
+      "Programming Language :: Python :: 3.12",
+      "Programming Language :: Python :: 3.9",
+      "Topic :: Scientific/Engineering",
+      "Topic :: System :: Distributed Computing"
+    ],
+    "docs_url": null,
+    "download_url": null,
+    "dynamic": null,
+    "home_page": null,
+    "keywords": "peer-to-peer, crdt, conflict-free replicated data types, byzantine fault tolerance, gossip protocol, multi-agent systems, decentralized synchronization, eventual consistency, agentic software engineering, formal methods, distributed systems, AetherMesh",
+    "license_expression": null,
+    "license_files": null,
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "aethermesh",
+    "package_url": "https://pypi.org/project/aethermesh/",
+    "platform": null,
+    "project_url": "https://pypi.org/project/aethermesh/",
+    "project_urls": {
+      "Homepage": "https://aethermesh-web.netlify.app\nRepository, https://github.com/gitdeeper15/aethermesh\nBug Tracker, https://github.com/gitdeeper15/aethermesh/issues\nResearch Paper, https://doi.org/10.5281/zenodo.24038038\nZenodo, https://doi.org/10.5281/zenodo.24038038\nORCID, https://orcid.org/0009-0003-8903-0029"
+    },
+    "provides_extra": null,
+    "release_url": "https://pypi.org/project/aethermesh/2.0.0/",
+    "requires_dist": [
+      "numpy>=1.24",
+      "cryptography>=41.0"
+    ],
+    "requires_python": ">=3.9",
+    "summary": "AetherMesh v2.0.0: Reference implementation of the decentralized P2P agent synchronization architecture",
+    "version": "2.0.0",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 27716412,
+  "ownership": {
+    "organization": null,
+    "roles": [
+      {
+        "role": "Owner",
+        "user": "gitdeeper"
+      }
+    ]
+  },
+  "releases": {
+    "2.0.0": [
+      {
+        "core-metadata": {
+          "sha256": "94d0005be4bdf70dbab2ac6db1d63cabe73923f2a1f76cb7abbfe2a4ecf149c7"
+        },
+        "filename": "aethermesh-2.0.0-py3-none-any.whl",
+        "has_sig": false,
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "requires_python": ">=3.9",
+        "size": 53934,
+        "upload_time": "2026-11-08T12:30:40",
+        "upload_time_iso_8601": "2026-11-08T12:30:40.872920Z",
+        "yanked": false,
+        "yanked_reason": null
+      },
+      {
+        "core-metadata": false,
+        "filename": "aethermesh-2.0.0.tar.gz",
+        "has_sig": false,
+        "packagetype": "sdist",
+        "python_version": "source",
+        "requires_python": ">=3.9",
+        "size": 76553,
+        "upload_time": "2026-11-08T12:30:43",
+        "upload_time_iso_8601": "2026-11-08T12:30:43.429380Z",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ]
+  }
+}

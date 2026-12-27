@@ -32,6 +32,9 @@ class UpstreamPackage(sprat.Package):
 
         self.urls = {}
         for (key, url) in urls.items():
+            if "\n" in url:
+                # https://github.com/gitdeeper16/ResilienceDynamics/issues/1
+                continue
             key = normalize_url_label(key)
             url = url.strip()
             if url.lower() == "unknown":
@@ -230,7 +233,7 @@ def update(old_database, new_database, files):
             if delta:
                 f.writelines(map("%s:%s\n".__mod__, delta))
                 f.write("\n")
-    except Exception as ex:
+    except Exception as ex:  # pragma: no cover
         ex.add_note(str(file))
         raise
     finally:

@@ -274,7 +274,7 @@ def test_filter(run):
 
     assert run("search", "-q", "-c", r"AGPLv3\+", r"k\ds") == "smol_k8s_lab\n"
     assert run("search", "-n^a", "-qc3.12").split() == \
-        ["arcplot", "armcortnet", "autogluon.timeseries"]
+        ["aethermesh", "arcplot", "armcortnet", "autogluon.timeseries"]
 
 
 @pytest.mark.parametrize("args", [("",), ("-q", ""), ("-n", ""), ("foo", "")])
