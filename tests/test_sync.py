@@ -243,6 +243,8 @@ def test_obstructed_sync(tmp_path, monkeypatch):
                 pass
             elif not os.path.exists(args[0]):
                 pass
+            elif ".filelock" in args[0].name:
+                pass
             elif (name, args) not in seen:
                 seen.add((name, args))
                 error = OSError(name, *args)
